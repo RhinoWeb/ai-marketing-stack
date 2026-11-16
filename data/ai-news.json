@@ -1,12 +1,32 @@
 {
-  "updated_at": "2026-11-09T06:04:53.792Z",
+  "updated_at": "2026-11-16T06:05:17.035Z",
   "articles": [
+    {
+      "objectID": "50493251",
+      "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
+      "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
+      "author": "speckx",
+      "points": 1102,
+      "num_comments": 649,
+      "created_at_i": 1794624779,
+      "story_text": null
+    },
+    {
+      "objectID": "50441444",
+      "title": "Generative AI uses more energy on non-English text",
+      "url": "https://news.umich.edu/generative-ai-uses-more-energy-on-non-english-text/",
+      "author": "DeepLogin",
+      "points": 231,
+      "num_comments": 126,
+      "created_at_i": 1794323248,
+      "story_text": null
+    },
     {
       "objectID": "50358582",
       "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
       "url": "https://arxiv.org/abs/2605.29713",
       "author": "ibobev",
-      "points": 394,
+      "points": 399,
       "num_comments": 60,
       "created_at_i": 1793742053,
       "story_text": null
@@ -439,16 +459,6 @@
       "points": 359,
       "num_comments": 236,
       "created_at_i": 1758217376,
-      "story_text": null
-    },
-    {
-      "objectID": "45261930",
-      "title": "Generative AI as Seniority-Biased Technological Change",
-      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5425555",
-      "author": "zeuch",
-      "points": 218,
-      "num_comments": 188,
-      "created_at_i": 1758029075,
       "story_text": null
     },
     {
@@ -982,16 +992,6 @@
       "points": 403,
       "num_comments": 755,
       "created_at_i": 1703931430,
-      "story_text": null
-    },
-    {
-      "objectID": "38556771",
-      "title": "Purple Llama: Towards open trust and safety in generative AI",
-      "url": "https://ai.meta.com/blog/purple-llama-open-trust-safety-generative-ai/",
-      "author": "amrrs",
-      "points": 337,
-      "num_comments": 320,
-      "created_at_i": 1701959747,
       "story_text": null
     }
   ]
