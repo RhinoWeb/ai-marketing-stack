@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-16T06:05:17.035Z",
+  "updated_at": "2026-11-23T06:05:03.824Z",
   "articles": [
     {
       "objectID": "50493251",
       "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
       "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
       "author": "speckx",
-      "points": 1102,
-      "num_comments": 649,
+      "points": 1116,
+      "num_comments": 651,
       "created_at_i": 1794624779,
       "story_text": null
     },
@@ -17,7 +17,7 @@
       "url": "https://news.umich.edu/generative-ai-uses-more-energy-on-non-english-text/",
       "author": "DeepLogin",
       "points": 231,
-      "num_comments": 126,
+      "num_comments": 131,
       "created_at_i": 1794323248,
       "story_text": null
     },
