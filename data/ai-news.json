@@ -1,13 +1,23 @@
 {
-  "updated_at": "2026-11-23T06:05:03.824Z",
+  "updated_at": "2026-11-30T06:05:08.777Z",
   "articles": [
+    {
+      "objectID": "50627340",
+      "title": "LLM agents work for their parent companies, not for you",
+      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+      "author": "surprisetalk",
+      "points": 1034,
+      "num_comments": 416,
+      "created_at_i": 1795524015,
+      "story_text": null
+    },
     {
       "objectID": "50493251",
       "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
       "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
       "author": "speckx",
-      "points": 1116,
-      "num_comments": 651,
+      "points": 1117,
+      "num_comments": 652,
       "created_at_i": 1794624779,
       "story_text": null
     },
@@ -774,16 +784,6 @@
       "points": 919,
       "num_comments": 332,
       "created_at_i": 1736208469,
-      "story_text": null
-    },
-    {
-      "objectID": "42584400",
-      "title": "Can LLMs write better code if you keep asking them to “write better code”?",
-      "url": "https://minimaxir.com/2025/01/write-better-code/",
-      "author": "rcarmo",
-      "points": 812,
-      "num_comments": 439,
-      "created_at_i": 1735900244,
       "story_text": null
     },
     {
