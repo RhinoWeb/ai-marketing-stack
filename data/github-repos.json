@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-11-30T06:05:06.313Z",
+  "updated_at": "2026-12-07T06:05:02.171Z",
   "repos": [
     {
       "id": 1209966933,
       "name": "rea",
       "full_name": "morluto/rea",
       "html_url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
-      "stargazers_count": 483678,
-      "forks_count": 117326,
+      "stargazers_count": 491661,
+      "forks_count": 118652,
       "topics": [
         "agent-skills",
         "ai",
@@ -18,7 +18,7 @@
         "cli",
         "cpp"
       ],
-      "updated_at": "2026-11-30T06:04:07Z",
+      "updated_at": "2026-12-07T06:04:24Z",
       "created_at": "2026-04-14T00:51:32Z"
     },
     {
@@ -28,8 +28,8 @@
       "html_url": "https://github.com/openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "language": "TypeScript",
-      "stargazers_count": 395452,
-      "forks_count": 83030,
+      "stargazers_count": 395753,
+      "forks_count": 83099,
       "topics": [
         "ai",
         "assistant",
@@ -38,7 +38,7 @@
         "openclaw",
         "own-your-data"
       ],
-      "updated_at": "2026-11-30T05:34:41Z",
+      "updated_at": "2026-12-07T06:00:36Z",
       "created_at": "2025-11-24T10:16:47Z"
     },
     {
@@ -48,8 +48,8 @@
       "html_url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stargazers_count": 330059,
-      "forks_count": 29413,
+      "stargazers_count": 334051,
+      "forks_count": 29953,
       "topics": [
         "ai",
         "brainstorming",
@@ -58,7 +58,7 @@
         "sdlc",
         "skills"
       ],
-      "updated_at": "2026-11-30T05:59:12Z",
+      "updated_at": "2026-12-07T06:04:26Z",
       "created_at": "2025-10-09T19:45:18Z"
     },
     {
@@ -68,8 +68,8 @@
       "html_url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "stargazers_count": 313133,
-      "forks_count": 45978,
+      "stargazers_count": 317827,
+      "forks_count": 46538,
       "topics": [
         "ai-agents",
         "anthropic",
@@ -78,7 +78,7 @@
         "developer-tools",
         "llm"
       ],
-      "updated_at": "2026-11-30T05:53:34Z",
+      "updated_at": "2026-12-07T05:56:59Z",
       "created_at": "2026-01-18T00:51:51Z"
     },
     {
@@ -88,8 +88,8 @@
       "html_url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stargazers_count": 267072,
-      "forks_count": 60709,
+      "stargazers_count": 268829,
+      "forks_count": 61298,
       "topics": [
         "ai",
         "ai-agent",
@@ -98,7 +98,7 @@
         "chatgpt",
         "claude"
       ],
-      "updated_at": "2026-11-30T06:00:27Z",
+      "updated_at": "2026-12-07T05:58:38Z",
       "created_at": "2025-07-22T22:22:28Z"
     },
     {
@@ -108,10 +108,10 @@
       "html_url": "https://github.com/multica-ai/andrej-karpathy-skills",
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "language": null,
-      "stargazers_count": 237248,
-      "forks_count": 23567,
+      "stargazers_count": 239035,
+      "forks_count": 23744,
       "topics": [],
-      "updated_at": "2026-11-30T06:04:35Z",
+      "updated_at": "2026-12-07T06:01:51Z",
       "created_at": "2026-01-27T03:53:13Z"
     },
     {
@@ -119,10 +119,10 @@
       "name": "firecrawl",
       "full_name": "firecrawl/firecrawl",
       "html_url": "https://github.com/firecrawl/firecrawl",
-      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stargazers_count": 213138,
-      "forks_count": 11326,
+      "stargazers_count": 217673,
+      "forks_count": 11658,
       "topics": [
         "ai",
         "ai-agents",
@@ -131,7 +131,7 @@
         "ai-search",
         "crawler"
       ],
-      "updated_at": "2026-11-30T06:02:54Z",
+      "updated_at": "2026-12-07T06:05:00Z",
       "created_at": "2024-04-15T21:02:29Z"
     },
     {
@@ -141,8 +141,8 @@
       "html_url": "https://github.com/n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "language": "TypeScript",
-      "stargazers_count": 212517,
-      "forks_count": 61703,
+      "stargazers_count": 213361,
+      "forks_count": 61772,
       "topics": [
         "ai",
         "apis",
@@ -151,28 +151,8 @@
         "data-flow",
         "development"
       ],
-      "updated_at": "2026-11-30T06:01:14Z",
+      "updated_at": "2026-12-07T05:54:25Z",
       "created_at": "2019-06-22T09:24:21Z"
-    },
-    {
-      "id": 45717250,
-      "name": "tensorflow",
-      "full_name": "tensorflow/tensorflow",
-      "html_url": "https://github.com/tensorflow/tensorflow",
-      "description": "An Open Source Machine Learning Framework for Everyone",
-      "language": "C++",
-      "stargazers_count": 201856,
-      "forks_count": 77300,
-      "topics": [
-        "deep-learning",
-        "deep-neural-networks",
-        "distributed",
-        "machine-learning",
-        "ml",
-        "neural-network"
-      ],
-      "updated_at": "2026-11-30T05:21:56Z",
-      "created_at": "2015-11-07T01:19:20Z"
     },
     {
       "id": 1266797999,
@@ -181,8 +161,8 @@
       "html_url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stargazers_count": 201625,
-      "forks_count": 11497,
+      "stargazers_count": 206096,
+      "forks_count": 11896,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -191,8 +171,28 @@
         "claude-code-plugin",
         "cursor-rules"
       ],
-      "updated_at": "2026-11-30T06:03:52Z",
+      "updated_at": "2026-12-07T06:04:03Z",
       "created_at": "2026-06-12T00:52:37Z"
+    },
+    {
+      "id": 45717250,
+      "name": "tensorflow",
+      "full_name": "tensorflow/tensorflow",
+      "html_url": "https://github.com/tensorflow/tensorflow",
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "language": "C++",
+      "stargazers_count": 201472,
+      "forks_count": 77325,
+      "topics": [
+        "deep-learning",
+        "deep-neural-networks",
+        "distributed",
+        "machine-learning",
+        "ml",
+        "neural-network"
+      ],
+      "updated_at": "2026-12-07T06:00:02Z",
+      "created_at": "2015-11-07T01:19:20Z"
     },
     {
       "id": 658928958,
@@ -201,8 +201,8 @@
       "html_url": "https://github.com/ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
-      "stargazers_count": 188568,
-      "forks_count": 19290,
+      "stargazers_count": 189408,
+      "forks_count": 19444,
       "topics": [
         "deepseek",
         "gemma",
@@ -211,7 +211,7 @@
         "golang",
         "gpt-oss"
       ],
-      "updated_at": "2026-11-30T05:32:16Z",
+      "updated_at": "2026-12-07T05:52:12Z",
       "created_at": "2023-06-26T19:39:32Z"
     },
     {
@@ -219,19 +219,19 @@
       "name": "AutoGPT",
       "full_name": "Significant-Gravitas/AutoGPT",
       "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
       "language": "Python",
-      "stargazers_count": 188233,
-      "forks_count": 45823,
+      "stargazers_count": 188322,
+      "forks_count": 45819,
       "topics": [
         "agentic-ai",
+        "agentic-workflow",
         "agents",
         "ai",
-        "artificial-intelligence",
-        "autonomous-agents",
-        "claude"
+        "ai-agent-builder",
+        "ai-agents"
       ],
-      "updated_at": "2026-11-30T04:45:30Z",
+      "updated_at": "2026-12-07T05:53:51Z",
       "created_at": "2023-03-16T09:21:07Z"
     },
     {
@@ -241,8 +241,8 @@
       "html_url": "https://github.com/f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "language": "MDX",
-      "stargazers_count": 178896,
-      "forks_count": 22778,
+      "stargazers_count": 179385,
+      "forks_count": 22806,
       "topics": [
         "ai",
         "artificial-intelligence",
@@ -251,7 +251,7 @@
         "chatgpt-prompts",
         "claude"
       ],
-      "updated_at": "2026-11-30T06:05:05Z",
+      "updated_at": "2026-12-07T06:03:44Z",
       "created_at": "2022-12-05T13:54:13Z"
     },
     {
@@ -261,10 +261,10 @@
       "html_url": "https://github.com/msitarzewski/agency-agents",
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
-      "stargazers_count": 171900,
-      "forks_count": 27981,
+      "stargazers_count": 173425,
+      "forks_count": 28374,
       "topics": [],
-      "updated_at": "2026-11-30T06:04:15Z",
+      "updated_at": "2026-12-07T05:58:12Z",
       "created_at": "2025-10-13T12:12:29Z"
     },
     {
@@ -274,8 +274,8 @@
       "html_url": "https://github.com/huggingface/transformers",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "language": "Python",
-      "stargazers_count": 169403,
-      "forks_count": 35342,
+      "stargazers_count": 169712,
+      "forks_count": 35418,
       "topics": [
         "audio",
         "deep-learning",
@@ -284,7 +284,7 @@
         "glm",
         "hacktoberfest"
       ],
-      "updated_at": "2026-11-30T05:58:14Z",
+      "updated_at": "2026-12-07T04:44:36Z",
       "created_at": "2018-10-29T13:56:00Z"
     },
     {
@@ -294,8 +294,8 @@
       "html_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
       "description": "Stable Diffusion web UI",
       "language": "Python",
-      "stargazers_count": 165429,
-      "forks_count": 30977,
+      "stargazers_count": 165418,
+      "forks_count": 30964,
       "topics": [
         "ai",
         "ai-art",
@@ -304,7 +304,7 @@
         "gradio",
         "image-generation"
       ],
-      "updated_at": "2026-11-30T05:59:20Z",
+      "updated_at": "2026-12-07T04:46:42Z",
       "created_at": "2022-08-22T14:05:26Z"
     },
     {
@@ -314,8 +314,8 @@
       "html_url": "https://github.com/langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "language": "Python",
-      "stargazers_count": 162130,
-      "forks_count": 25596,
+      "stargazers_count": 162548,
+      "forks_count": 25680,
       "topics": [
         "agent",
         "agentic-ai",
@@ -324,7 +324,7 @@
         "ai",
         "automation"
       ],
-      "updated_at": "2026-11-30T05:06:52Z",
+      "updated_at": "2026-12-07T06:04:13Z",
       "created_at": "2023-04-12T07:40:24Z"
     },
     {
@@ -334,8 +334,8 @@
       "html_url": "https://github.com/open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "language": "Svelte",
-      "stargazers_count": 159834,
-      "forks_count": 23194,
+      "stargazers_count": 160400,
+      "forks_count": 23283,
       "topics": [
         "ai",
         "llm",
@@ -344,48 +344,8 @@
         "llms",
         "mcp"
       ],
-      "updated_at": "2026-11-30T05:32:19Z",
+      "updated_at": "2026-12-07T05:54:07Z",
       "created_at": "2023-10-06T22:08:27Z"
-    },
-    {
-      "id": 132464395,
-      "name": "JavaGuide",
-      "full_name": "Snailclimb/JavaGuide",
-      "html_url": "https://github.com/Snailclimb/JavaGuide",
-      "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-      "language": "JavaScript",
-      "stargazers_count": 159713,
-      "forks_count": 46085,
-      "topics": [
-        "agent",
-        "ai",
-        "context-engineering",
-        "deepseek",
-        "interview",
-        "java"
-      ],
-      "updated_at": "2026-11-30T04:26:26Z",
-      "created_at": "2018-05-07T13:27:00Z"
-    },
-    {
-      "id": 599320067,
-      "name": "langflow",
-      "full_name": "langflow-ai/langflow",
-      "html_url": "https://github.com/langflow-ai/langflow",
-      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-      "language": "Python",
-      "stargazers_count": 157027,
-      "forks_count": 10473,
-      "topics": [
-        "agents",
-        "chatgpt",
-        "generative-ai",
-        "large-language-models",
-        "multiagent",
-        "react-flow"
-      ],
-      "updated_at": "2026-11-30T05:43:16Z",
-      "created_at": "2023-02-08T22:28:03Z"
     },
     {
       "id": 1106996539,
@@ -394,8 +354,8 @@
       "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stargazers_count": 156033,
-      "forks_count": 16447,
+      "stargazers_count": 160045,
+      "forks_count": 16839,
       "topics": [
         "ai-skills",
         "antigravity",
@@ -404,8 +364,28 @@
         "codex",
         "command-line"
       ],
-      "updated_at": "2026-11-30T06:03:12Z",
+      "updated_at": "2026-12-07T06:04:44Z",
       "created_at": "2025-11-30T11:36:31Z"
+    },
+    {
+      "id": 132464395,
+      "name": "JavaGuide",
+      "full_name": "Snailclimb/JavaGuide",
+      "html_url": "https://github.com/Snailclimb/JavaGuide",
+      "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
+      "language": "JavaScript",
+      "stargazers_count": 159809,
+      "forks_count": 46075,
+      "topics": [
+        "agent",
+        "ai",
+        "context-engineering",
+        "deepseek",
+        "interview",
+        "java"
+      ],
+      "updated_at": "2026-12-07T05:52:08Z",
+      "created_at": "2018-05-07T13:27:00Z"
     },
     {
       "id": 1200597263,
@@ -414,8 +394,8 @@
       "html_url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "language": "Python",
-      "stargazers_count": 155089,
-      "forks_count": 14938,
+      "stargazers_count": 157918,
+      "forks_count": 15195,
       "topics": [
         "ai-agents",
         "antigravity",
@@ -424,8 +404,28 @@
         "code-analysis",
         "code-search"
       ],
-      "updated_at": "2026-11-30T06:05:00Z",
+      "updated_at": "2026-12-07T06:02:13Z",
       "created_at": "2026-04-03T15:49:07Z"
+    },
+    {
+      "id": 599320067,
+      "name": "langflow",
+      "full_name": "langflow-ai/langflow",
+      "html_url": "https://github.com/langflow-ai/langflow",
+      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+      "language": "Python",
+      "stargazers_count": 157131,
+      "forks_count": 10504,
+      "topics": [
+        "agents",
+        "chatgpt",
+        "generative-ai",
+        "large-language-models",
+        "multiagent",
+        "react-flow"
+      ],
+      "updated_at": "2026-12-07T05:27:34Z",
+      "created_at": "2023-02-08T22:28:03Z"
     },
     {
       "id": 1042367133,
@@ -434,8 +434,8 @@
       "html_url": "https://github.com/github/spec-kit",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
       "language": "Python",
-      "stargazers_count": 152979,
-      "forks_count": 13742,
+      "stargazers_count": 154208,
+      "forks_count": 13850,
       "topics": [
         "ai",
         "copilot",
@@ -444,7 +444,7 @@
         "prd",
         "spec"
       ],
-      "updated_at": "2026-11-30T06:01:08Z",
+      "updated_at": "2026-12-07T05:56:17Z",
       "created_at": "2025-08-21T22:54:31Z"
     },
     {
@@ -454,8 +454,8 @@
       "html_url": "https://github.com/langchain-ai/langchain",
       "description": "The agent engineering platform.",
       "language": "Python",
-      "stargazers_count": 150167,
-      "forks_count": 25212,
+      "stargazers_count": 150462,
+      "forks_count": 25248,
       "topics": [
         "agents",
         "ai",
@@ -464,7 +464,7 @@
         "chatgpt",
         "deepagents"
       ],
-      "updated_at": "2026-11-30T05:38:31Z",
+      "updated_at": "2026-12-07T05:38:27Z",
       "created_at": "2022-10-17T02:58:36Z"
     },
     {
@@ -474,8 +474,8 @@
       "html_url": "https://github.com/Comfy-Org/ComfyUI",
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
       "language": "Python",
-      "stargazers_count": 149275,
-      "forks_count": 17822,
+      "stargazers_count": 150289,
+      "forks_count": 17997,
       "topics": [
         "ai",
         "comfy",
@@ -484,7 +484,7 @@
         "pytorch",
         "stable-diffusion"
       ],
-      "updated_at": "2026-11-30T05:38:22Z",
+      "updated_at": "2026-12-07T06:04:37Z",
       "created_at": "2023-01-17T03:15:56Z"
     },
     {
@@ -494,8 +494,8 @@
       "html_url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
       "language": "Python",
-      "stargazers_count": 146648,
-      "forks_count": 23670,
+      "stargazers_count": 148090,
+      "forks_count": 23922,
       "topics": [
         "ai-video-generator",
         "content-creation",
@@ -504,7 +504,7 @@
         "llm",
         "python"
       ],
-      "updated_at": "2026-11-30T06:01:59Z",
+      "updated_at": "2026-12-07T06:03:55Z",
       "created_at": "2024-03-11T02:57:34Z"
     },
     {
@@ -514,15 +514,15 @@
       "html_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "language": "Python",
-      "stargazers_count": 146273,
-      "forks_count": 21552,
+      "stargazers_count": 147101,
+      "forks_count": 21730,
       "topics": [
         "agents",
         "llms",
         "python",
         "rag"
       ],
-      "updated_at": "2026-11-30T05:47:48Z",
+      "updated_at": "2026-12-07T05:42:38Z",
       "created_at": "2024-04-29T05:30:25Z"
     },
     {
@@ -532,8 +532,8 @@
       "html_url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
       "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
       "language": null,
-      "stargazers_count": 144937,
-      "forks_count": 34607,
+      "stargazers_count": 145064,
+      "forks_count": 34588,
       "topics": [
         "ai",
         "bolt",
@@ -542,7 +542,7 @@
         "cursor",
         "cursorai"
       ],
-      "updated_at": "2026-11-30T05:24:10Z",
+      "updated_at": "2026-12-07T06:01:44Z",
       "created_at": "2025-03-05T16:38:29Z"
     },
     {
@@ -552,12 +552,12 @@
       "html_url": "https://github.com/ggml-org/llama.cpp",
       "description": "LLM inference in C/C++",
       "language": "C++",
-      "stargazers_count": 136677,
-      "forks_count": 26281,
+      "stargazers_count": 137975,
+      "forks_count": 26748,
       "topics": [
         "ggml"
       ],
-      "updated_at": "2026-11-30T05:56:19Z",
+      "updated_at": "2026-12-07T05:44:59Z",
       "created_at": "2023-03-10T18:58:00Z"
     },
     {
@@ -567,8 +567,8 @@
       "html_url": "https://github.com/shadcn-ui/ui",
       "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
       "language": "TypeScript",
-      "stargazers_count": 129484,
-      "forks_count": 11419,
+      "stargazers_count": 130113,
+      "forks_count": 11518,
       "topics": [
         "ai",
         "base-ui",
@@ -577,8 +577,28 @@
         "generative-ai",
         "generative-ui"
       ],
-      "updated_at": "2026-11-30T05:39:13Z",
+      "updated_at": "2026-12-07T06:04:50Z",
       "created_at": "2023-01-04T12:43:27Z"
+    },
+    {
+      "id": 1162099055,
+      "name": "taste-skill",
+      "full_name": "Leonxlnx/taste-skill",
+      "html_url": "https://github.com/Leonxlnx/taste-skill",
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "language": "JavaScript",
+      "stargazers_count": 126502,
+      "forks_count": 8589,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "updated_at": "2026-12-07T06:03:26Z",
+      "created_at": "2026-02-19T21:44:05Z"
     },
     {
       "id": 1035029907,
@@ -587,31 +607,11 @@
       "html_url": "https://github.com/earendil-works/pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
-      "stargazers_count": 124764,
-      "forks_count": 16141,
+      "stargazers_count": 125952,
+      "forks_count": 16313,
       "topics": [],
-      "updated_at": "2026-11-30T05:59:28Z",
+      "updated_at": "2026-12-07T06:00:33Z",
       "created_at": "2025-08-09T14:03:50Z"
-    },
-    {
-      "id": 655806940,
-      "name": "generative-ai-for-beginners",
-      "full_name": "microsoft/generative-ai-for-beginners",
-      "html_url": "https://github.com/microsoft/generative-ai-for-beginners",
-      "description": "21 Lessons, Get Started Building with Generative AI ",
-      "language": "Jupyter Notebook",
-      "stargazers_count": 124566,
-      "forks_count": 67251,
-      "topics": [
-        "ai",
-        "azure",
-        "chatgpt",
-        "dall-e",
-        "generative-ai",
-        "generativeai"
-      ],
-      "updated_at": "2026-11-30T05:59:32Z",
-      "created_at": "2023-06-19T16:28:59Z"
     },
     {
       "id": 909213664,
@@ -620,8 +620,8 @@
       "html_url": "https://github.com/TauricResearch/TradingAgents",
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
-      "stargazers_count": 124153,
-      "forks_count": 23752,
+      "stargazers_count": 125650,
+      "forks_count": 24040,
       "topics": [
         "agent",
         "finance",
@@ -629,7 +629,7 @@
         "multiagent",
         "trading"
       ],
-      "updated_at": "2026-11-30T06:02:08Z",
+      "updated_at": "2026-12-07T05:56:59Z",
       "created_at": "2024-12-28T03:31:08Z"
     },
     {
@@ -639,8 +639,8 @@
       "html_url": "https://github.com/JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
-      "stargazers_count": 123756,
-      "forks_count": 7243,
+      "stargazers_count": 125296,
+      "forks_count": 7356,
       "topics": [
         "ai",
         "anthropic",
@@ -649,108 +649,28 @@
         "claude-code",
         "llm"
       ],
-      "updated_at": "2026-11-30T06:05:01Z",
+      "updated_at": "2026-12-07T05:37:00Z",
       "created_at": "2026-04-04T10:03:00Z"
     },
     {
-      "id": 1162099055,
-      "name": "taste-skill",
-      "full_name": "Leonxlnx/taste-skill",
-      "html_url": "https://github.com/Leonxlnx/taste-skill",
-      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "language": "JavaScript",
-      "stargazers_count": 123190,
-      "forks_count": 8315,
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "anti-slop",
-        "claude-code",
-        "codex",
-        "cursor"
-      ],
-      "updated_at": "2026-11-30T05:57:07Z",
-      "created_at": "2026-02-19T21:44:05Z"
-    },
-    {
-      "id": 881458615,
-      "name": "browser-use",
-      "full_name": "browser-use/browser-use",
-      "html_url": "https://github.com/browser-use/browser-use",
-      "description": "Browser Use: open source browser agent infrastructure",
-      "language": "Python",
-      "stargazers_count": 122372,
-      "forks_count": 13696,
-      "topics": [
-        "ai-agents",
-        "ai-tools",
-        "browser-agent",
-        "browser-automation",
-        "browser-use",
-        "cdp"
-      ],
-      "updated_at": "2026-11-30T05:56:01Z",
-      "created_at": "2024-10-31T16:00:56Z"
-    },
-    {
-      "id": 1158722119,
-      "name": "agent-skills",
-      "full_name": "addyosmani/agent-skills",
-      "html_url": "https://github.com/addyosmani/agent-skills",
-      "description": "Production-grade engineering skills for AI coding agents.",
-      "language": "JavaScript",
-      "stargazers_count": 121426,
-      "forks_count": 12634,
-      "topics": [
-        "agent-skills",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "cursor",
-        "skills"
-      ],
-      "updated_at": "2026-11-30T05:54:57Z",
-      "created_at": "2026-02-15T20:20:26Z"
-    },
-    {
-      "id": 1048065319,
-      "name": "claude-mem",
-      "full_name": "thedotmack/claude-mem",
-      "html_url": "https://github.com/thedotmack/claude-mem",
-      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "language": "TypeScript",
-      "stargazers_count": 120709,
-      "forks_count": 10501,
+      "id": 655806940,
+      "name": "generative-ai-for-beginners",
+      "full_name": "microsoft/generative-ai-for-beginners",
+      "html_url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "description": "21 Lessons, Get Started Building with Generative AI ",
+      "language": "Jupyter Notebook",
+      "stargazers_count": 124989,
+      "forks_count": 67550,
       "topics": [
         "ai",
-        "ai-agents",
-        "ai-memory",
-        "anthropic",
-        "artificial-intelligence",
-        "chromadb"
+        "azure",
+        "chatgpt",
+        "dall-e",
+        "generative-ai",
+        "generativeai"
       ],
-      "updated_at": "2026-11-30T05:58:02Z",
-      "created_at": "2025-08-31T20:50:03Z"
-    },
-    {
-      "id": 1206390571,
-      "name": "VoiceStudio",
-      "full_name": "debpalash/VoiceStudio",
-      "html_url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "language": "Python",
-      "stargazers_count": 120487,
-      "forks_count": 13447,
-      "topics": [
-        "ai",
-        "audiobook",
-        "cuda",
-        "dubbing",
-        "elevenlabs-alternative",
-        "huggingface"
-      ],
-      "updated_at": "2026-11-30T06:04:28Z",
-      "created_at": "2026-04-09T21:40:26Z"
+      "updated_at": "2026-12-07T05:32:19Z",
+      "created_at": "2023-06-19T16:28:59Z"
     },
     {
       "id": 1097346685,
@@ -759,8 +679,8 @@
       "html_url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "stargazers_count": 119100,
-      "forks_count": 7138,
+      "stargazers_count": 123149,
+      "forks_count": 7512,
       "topics": [
         "agent-skills",
         "ai",
@@ -768,8 +688,68 @@
         "design",
         "slop"
       ],
-      "updated_at": "2026-11-30T05:57:42Z",
+      "updated_at": "2026-12-07T06:01:21Z",
       "created_at": "2025-11-16T01:52:04Z"
+    },
+    {
+      "id": 1158722119,
+      "name": "agent-skills",
+      "full_name": "addyosmani/agent-skills",
+      "html_url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "language": "JavaScript",
+      "stargazers_count": 123124,
+      "forks_count": 12801,
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "skills"
+      ],
+      "updated_at": "2026-12-07T06:04:43Z",
+      "created_at": "2026-02-15T20:20:26Z"
+    },
+    {
+      "id": 881458615,
+      "name": "browser-use",
+      "full_name": "browser-use/browser-use",
+      "html_url": "https://github.com/browser-use/browser-use",
+      "description": "Browser Use: open source browser agent infrastructure",
+      "language": "Python",
+      "stargazers_count": 122923,
+      "forks_count": 13772,
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "browser-agent",
+        "browser-automation",
+        "browser-use",
+        "cdp"
+      ],
+      "updated_at": "2026-12-07T05:37:36Z",
+      "created_at": "2024-10-31T16:00:56Z"
+    },
+    {
+      "id": 1048065319,
+      "name": "claude-mem",
+      "full_name": "thedotmack/claude-mem",
+      "html_url": "https://github.com/thedotmack/claude-mem",
+      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "language": "TypeScript",
+      "stargazers_count": 122050,
+      "forks_count": 10653,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-memory",
+        "anthropic",
+        "artificial-intelligence",
+        "chromadb"
+      ],
+      "updated_at": "2026-12-07T06:03:50Z",
+      "created_at": "2025-08-31T20:50:03Z"
     },
     {
       "id": 1170821064,
@@ -778,8 +758,8 @@
       "html_url": "https://github.com/paperclipai/paperclip",
       "description": "The open-source app everyone uses to manage agents at work",
       "language": "TypeScript",
-      "stargazers_count": 118262,
-      "forks_count": 19691,
+      "stargazers_count": 120041,
+      "forks_count": 20019,
       "topics": [
         "acpx",
         "agent-orchestration",
@@ -788,7 +768,7 @@
         "ai-agents",
         "ai-engineering"
       ],
-      "updated_at": "2026-11-30T06:00:26Z",
+      "updated_at": "2026-12-07T06:03:43Z",
       "created_at": "2026-03-02T15:01:51Z"
     },
     {
@@ -798,8 +778,8 @@
       "html_url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
-      "stargazers_count": 115982,
-      "forks_count": 10450,
+      "stargazers_count": 117711,
+      "forks_count": 10654,
       "topics": [
         "agent-infrastructure",
         "ai-agent",
@@ -808,7 +788,7 @@
         "bilibili",
         "claude-code"
       ],
-      "updated_at": "2026-11-30T06:04:42Z",
+      "updated_at": "2026-12-07T05:56:43Z",
       "created_at": "2026-02-24T02:10:24Z"
     },
     {
@@ -818,8 +798,8 @@
       "html_url": "https://github.com/supabase/supabase",
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "language": "TypeScript",
-      "stargazers_count": 115638,
-      "forks_count": 15100,
+      "stargazers_count": 115964,
+      "forks_count": 15140,
       "topics": [
         "ai",
         "alternative",
@@ -828,7 +808,7 @@
         "deno",
         "embeddings"
       ],
-      "updated_at": "2026-11-30T05:44:43Z",
+      "updated_at": "2026-12-07T06:03:56Z",
       "created_at": "2019-10-12T05:56:49Z"
     },
     {
@@ -838,8 +818,8 @@
       "html_url": "https://github.com/nexu-io/open-design",
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
       "language": "TypeScript",
-      "stargazers_count": 110259,
-      "forks_count": 12439,
+      "stargazers_count": 111346,
+      "forks_count": 12540,
       "topics": [
         "agent-skills",
         "ai-design",
@@ -848,7 +828,7 @@
         "claude-design",
         "codex-design"
       ],
-      "updated_at": "2026-11-30T05:51:49Z",
+      "updated_at": "2026-12-07T05:51:34Z",
       "created_at": "2026-04-28T04:25:20Z"
     },
     {
@@ -858,8 +838,8 @@
       "html_url": "https://github.com/google-gemini/gemini-cli",
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "language": "TypeScript",
-      "stargazers_count": 109396,
-      "forks_count": 15040,
+      "stargazers_count": 109717,
+      "forks_count": 15101,
       "topics": [
         "ai",
         "ai-agents",
@@ -868,7 +848,7 @@
         "gemini-api",
         "mcp-client"
       ],
-      "updated_at": "2026-11-30T05:51:16Z",
+      "updated_at": "2026-12-07T05:51:48Z",
       "created_at": "2025-04-17T17:04:31Z"
     },
     {
@@ -878,8 +858,8 @@
       "html_url": "https://github.com/rasbt/LLMs-from-scratch",
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
-      "stargazers_count": 109307,
-      "forks_count": 16889,
+      "stargazers_count": 109652,
+      "forks_count": 16943,
       "topics": [
         "ai",
         "artificial-intelligence",
@@ -888,7 +868,7 @@
         "finetuning",
         "from-scratch"
       ],
-      "updated_at": "2026-11-30T05:32:26Z",
+      "updated_at": "2026-12-07T06:01:09Z",
       "created_at": "2023-07-23T18:15:57Z"
     },
     {
@@ -898,8 +878,8 @@
       "html_url": "https://github.com/D4Vinci/Scrapling",
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
       "language": "Python",
-      "stargazers_count": 107120,
-      "forks_count": 11264,
+      "stargazers_count": 108337,
+      "forks_count": 11415,
       "topics": [
         "ai",
         "ai-scraping",
@@ -908,7 +888,7 @@
         "crawling",
         "crawling-python"
       ],
-      "updated_at": "2026-11-30T06:01:04Z",
+      "updated_at": "2026-12-07T06:00:32Z",
       "created_at": "2024-10-13T20:29:53Z"
     },
     {
@@ -918,8 +898,8 @@
       "html_url": "https://github.com/pytorch/pytorch",
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "language": "Python",
-      "stargazers_count": 105763,
-      "forks_count": 30634,
+      "stargazers_count": 106034,
+      "forks_count": 30706,
       "topics": [
         "autograd",
         "deep-learning",
@@ -928,7 +908,7 @@
         "neural-network",
         "numpy"
       ],
-      "updated_at": "2026-11-30T05:30:16Z",
+      "updated_at": "2026-12-07T04:50:36Z",
       "created_at": "2016-08-13T05:26:41Z"
     },
     {
@@ -938,8 +918,8 @@
       "html_url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
-      "stargazers_count": 101541,
-      "forks_count": 6959,
+      "stargazers_count": 104695,
+      "forks_count": 7177,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -948,7 +928,7 @@
         "claude-skills",
         "code-analysis"
       ],
-      "updated_at": "2026-11-30T06:03:48Z",
+      "updated_at": "2026-12-07T06:01:03Z",
       "created_at": "2026-04-15T05:27:37Z"
     },
     {
@@ -958,10 +938,10 @@
       "html_url": "https://github.com/karpathy/autoresearch",
       "description": "AI agents running research on single-GPU nanochat training automatically",
       "language": "Python",
-      "stargazers_count": 100799,
-      "forks_count": 13820,
+      "stargazers_count": 101529,
+      "forks_count": 13894,
       "topics": [],
-      "updated_at": "2026-11-30T05:41:33Z",
+      "updated_at": "2026-12-07T06:00:02Z",
       "created_at": "2026-03-06T22:00:43Z"
     },
     {
@@ -971,8 +951,8 @@
       "html_url": "https://github.com/hacksider/Deep-Live-Cam",
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
-      "stargazers_count": 99030,
-      "forks_count": 14484,
+      "stargazers_count": 99342,
+      "forks_count": 14549,
       "topics": [
         "ai",
         "ai-deep-fake",
@@ -981,8 +961,24 @@
         "artificial-intelligence",
         "deep-fake"
       ],
-      "updated_at": "2026-11-30T05:33:48Z",
+      "updated_at": "2026-12-07T04:54:23Z",
       "created_at": "2023-09-24T13:19:31Z"
+    },
+    {
+      "id": 896335270,
+      "name": "awesome-mcp-servers",
+      "full_name": "punkpeye/awesome-mcp-servers",
+      "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "description": "A collection of MCP servers.",
+      "language": null,
+      "stargazers_count": 98891,
+      "forks_count": 21869,
+      "topics": [
+        "ai",
+        "mcp"
+      ],
+      "updated_at": "2026-12-07T05:14:26Z",
+      "created_at": "2024-11-30T04:49:10Z"
     },
     {
       "id": 599547518,
@@ -991,8 +987,8 @@
       "html_url": "https://github.com/vllm-project/vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
-      "stargazers_count": 97872,
-      "forks_count": 25480,
+      "stargazers_count": 98356,
+      "forks_count": 25807,
       "topics": [
         "amd",
         "blackwell",
@@ -1001,8 +997,28 @@
         "deepseek-v3",
         "gpt"
       ],
-      "updated_at": "2026-11-30T05:30:29Z",
+      "updated_at": "2026-12-07T06:02:55Z",
       "created_at": "2023-02-09T11:23:20Z"
+    },
+    {
+      "id": 1385896447,
+      "name": "dsh-our-free-model",
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+      "language": "JavaScript",
+      "stargazers_count": 95399,
+      "forks_count": 2726,
+      "topics": [
+        "ai-agents",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "updated_at": "2026-12-07T06:04:37Z",
+      "created_at": "2026-09-24T16:17:19Z"
     },
     {
       "id": 771302083,
@@ -1011,8 +1027,8 @@
       "html_url": "https://github.com/OpenHands/OpenHands",
       "description": "🙌 OpenHands: AI-Driven Development",
       "language": "TypeScript",
-      "stargazers_count": 94581,
-      "forks_count": 12699,
+      "stargazers_count": 95034,
+      "forks_count": 12768,
       "topics": [
         "agent",
         "artificial-intelligence",
@@ -1021,7 +1037,7 @@
         "cli",
         "developer-tools"
       ],
-      "updated_at": "2026-11-30T05:54:13Z",
+      "updated_at": "2026-12-07T05:39:22Z",
       "created_at": "2024-03-13T03:33:31Z"
     },
     {
@@ -1031,8 +1047,8 @@
       "html_url": "https://github.com/microsoft/ML-For-Beginners",
       "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
       "language": "Jupyter Notebook",
-      "stargazers_count": 92543,
-      "forks_count": 22999,
+      "stargazers_count": 92662,
+      "forks_count": 23026,
       "topics": [
         "data-science",
         "education",
@@ -1041,48 +1057,8 @@
         "machinelearning",
         "machinelearning-python"
       ],
-      "updated_at": "2026-11-30T05:40:57Z",
+      "updated_at": "2026-12-07T05:35:22Z",
       "created_at": "2021-03-03T01:34:05Z"
-    },
-    {
-      "id": 1385896447,
-      "name": "dsh-our-free-model",
-      "full_name": "Ebony-Vinyl/dsh-our-free-model",
-      "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "language": "JavaScript",
-      "stargazers_count": 90867,
-      "forks_count": 2580,
-      "topics": [
-        "ai-agents",
-        "deepseek",
-        "deepseek-harness",
-        "developer-tools",
-        "dsh",
-        "dsh-plugin"
-      ],
-      "updated_at": "2026-11-30T06:04:56Z",
-      "created_at": "2026-09-24T16:17:19Z"
-    },
-    {
-      "id": 1139971460,
-      "name": "rtk",
-      "full_name": "rtk-ai/rtk",
-      "html_url": "https://github.com/rtk-ai/rtk",
-      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "language": "Rust",
-      "stargazers_count": 88245,
-      "forks_count": 5682,
-      "topics": [
-        "agentic-coding",
-        "ai-coding",
-        "anthropic",
-        "claude-code",
-        "cli",
-        "command-line-tool"
-      ],
-      "updated_at": "2026-11-30T06:02:27Z",
-      "created_at": "2026-01-22T16:54:16Z"
     },
     {
       "id": 1052050442,
@@ -1091,16 +1067,36 @@
       "html_url": "https://github.com/datawhalechina/hello-agents",
       "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
       "language": "Python",
-      "stargazers_count": 88231,
-      "forks_count": 11021,
+      "stargazers_count": 89054,
+      "forks_count": 11133,
       "topics": [
         "agent",
         "llm",
         "rag",
         "tutorial"
       ],
-      "updated_at": "2026-11-30T05:57:52Z",
+      "updated_at": "2026-12-07T06:03:59Z",
       "created_at": "2025-09-07T09:50:24Z"
+    },
+    {
+      "id": 1139971460,
+      "name": "rtk",
+      "full_name": "rtk-ai/rtk",
+      "html_url": "https://github.com/rtk-ai/rtk",
+      "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+      "language": "Rust",
+      "stargazers_count": 88985,
+      "forks_count": 5752,
+      "topics": [
+        "agentic-coding",
+        "ai-coding",
+        "anthropic",
+        "claude-code",
+        "cli",
+        "command-line-tool"
+      ],
+      "updated_at": "2026-12-07T05:47:05Z",
+      "created_at": "2026-01-22T16:54:16Z"
     },
     {
       "id": 798201435,
@@ -1109,8 +1105,8 @@
       "html_url": "https://github.com/unclecode/crawl4ai",
       "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
       "language": "Python",
-      "stargazers_count": 88149,
-      "forks_count": 9204,
+      "stargazers_count": 88584,
+      "forks_count": 9249,
       "topics": [
         "ai",
         "ai-agents",
@@ -1119,7 +1115,7 @@
         "data-extraction",
         "llm"
       ],
-      "updated_at": "2026-11-30T05:55:34Z",
+      "updated_at": "2026-12-07T06:04:56Z",
       "created_at": "2024-05-09T09:48:50Z"
     },
     {
@@ -1129,8 +1125,8 @@
       "html_url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
-      "stargazers_count": 85974,
-      "forks_count": 12144,
+      "stargazers_count": 86200,
+      "forks_count": 12192,
       "topics": [
         "agent",
         "agentic",
@@ -1139,7 +1135,7 @@
         "ai",
         "ai-agents"
       ],
-      "updated_at": "2026-11-30T05:40:22Z",
+      "updated_at": "2026-12-07T04:47:00Z",
       "created_at": "2025-05-07T02:50:19Z"
     },
     {
@@ -1149,8 +1145,8 @@
       "html_url": "https://github.com/mlabonne/llm-course",
       "description": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
       "language": null,
-      "stargazers_count": 85339,
-      "forks_count": 9912,
+      "stargazers_count": 85574,
+      "forks_count": 9960,
       "topics": [
         "course",
         "large-language-models",
@@ -1158,7 +1154,7 @@
         "machine-learning",
         "roadmap"
       ],
-      "updated_at": "2026-11-30T01:27:49Z",
+      "updated_at": "2026-12-07T05:48:57Z",
       "created_at": "2023-06-17T22:16:25Z"
     },
     {
@@ -1168,8 +1164,8 @@
       "html_url": "https://github.com/Developer-Y/cs-video-courses",
       "description": "List of Computer Science courses with video lectures.",
       "language": null,
-      "stargazers_count": 85097,
-      "forks_count": 11687,
+      "stargazers_count": 85136,
+      "forks_count": 11681,
       "topics": [
         "algorithms",
         "bioinformatics",
@@ -1178,7 +1174,7 @@
         "computer-architecture",
         "computer-science"
       ],
-      "updated_at": "2026-11-30T05:27:13Z",
+      "updated_at": "2026-12-07T04:02:36Z",
       "created_at": "2016-10-21T17:02:11Z"
     },
     {
@@ -1188,8 +1184,8 @@
       "html_url": "https://github.com/d2l-ai/d2l-zh",
       "description": "《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。",
       "language": "Python",
-      "stargazers_count": 82816,
-      "forks_count": 12483,
+      "stargazers_count": 82931,
+      "forks_count": 12489,
       "topics": [
         "book",
         "chinese",
@@ -1198,7 +1194,7 @@
         "machine-learning",
         "natural-language-processing"
       ],
-      "updated_at": "2026-11-30T03:29:53Z",
+      "updated_at": "2026-12-07T03:52:30Z",
       "created_at": "2017-08-23T04:40:24Z"
     },
     {
@@ -1208,8 +1204,8 @@
       "html_url": "https://github.com/microsoft/ai-agents-for-beginners",
       "description": "18 Lessons to Get Started Building AI Agents",
       "language": "Jupyter Notebook",
-      "stargazers_count": 81267,
-      "forks_count": 26587,
+      "stargazers_count": 82205,
+      "forks_count": 26862,
       "topics": [
         "agentic-ai",
         "agentic-framework",
@@ -1218,7 +1214,7 @@
         "ai-agents-framework",
         "autogen"
       ],
-      "updated_at": "2026-11-30T05:42:23Z",
+      "updated_at": "2026-12-07T06:02:35Z",
       "created_at": "2024-11-28T10:42:52Z"
     },
     {
@@ -1228,8 +1224,8 @@
       "html_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
       "language": "Python",
-      "stargazers_count": 81189,
-      "forks_count": 14584,
+      "stargazers_count": 81849,
+      "forks_count": 14766,
       "topics": [
         "agents",
         "ai",
@@ -1238,58 +1234,18 @@
         "computer-vision",
         "course"
       ],
-      "updated_at": "2026-11-30T05:43:18Z",
+      "updated_at": "2026-12-07T06:03:45Z",
       "created_at": "2026-03-18T18:38:02Z"
-    },
-    {
-      "id": 1129940957,
-      "name": "headroom",
-      "full_name": "headroomlabs-ai/headroom",
-      "html_url": "https://github.com/headroomlabs-ai/headroom",
-      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-      "language": "Python",
-      "stargazers_count": 81168,
-      "forks_count": 6380,
-      "topics": [
-        "agent",
-        "ai",
-        "anthropic",
-        "claude-code",
-        "compression",
-        "context-engineering"
-      ],
-      "updated_at": "2026-11-30T05:02:01Z",
-      "created_at": "2026-01-07T19:58:51Z"
-    },
-    {
-      "id": 1010681419,
-      "name": "learn-claude-code",
-      "full_name": "shareAI-lab/learn-claude-code",
-      "html_url": "https://github.com/shareAI-lab/learn-claude-code",
-      "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
-      "language": "Python",
-      "stargazers_count": 81072,
-      "forks_count": 12926,
-      "topics": [
-        "agent",
-        "agent-development",
-        "ai-agent",
-        "claude",
-        "claude-code",
-        "educational"
-      ],
-      "updated_at": "2026-11-30T05:03:43Z",
-      "created_at": "2025-06-29T15:34:15Z"
     },
     {
       "id": 725205304,
       "name": "unsloth",
       "full_name": "unslothai/unsloth",
       "html_url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stargazers_count": 80540,
-      "forks_count": 7520,
+      "stargazers_count": 81779,
+      "forks_count": 7765,
       "topics": [
         "agent",
         "ai",
@@ -1298,8 +1254,68 @@
         "fine-tuning",
         "gemma"
       ],
-      "updated_at": "2026-11-30T05:11:18Z",
+      "updated_at": "2026-12-07T06:03:31Z",
       "created_at": "2023-11-29T16:50:09Z"
+    },
+    {
+      "id": 1129940957,
+      "name": "headroom",
+      "full_name": "headroomlabs-ai/headroom",
+      "html_url": "https://github.com/headroomlabs-ai/headroom",
+      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "language": "Python",
+      "stargazers_count": 81651,
+      "forks_count": 6447,
+      "topics": [
+        "agent",
+        "ai",
+        "anthropic",
+        "claude-code",
+        "compression",
+        "context-engineering"
+      ],
+      "updated_at": "2026-12-07T05:24:49Z",
+      "created_at": "2026-01-07T19:58:51Z"
+    },
+    {
+      "id": 1140843380,
+      "name": "last30days-skill",
+      "full_name": "mvanhorn/last30days-skill",
+      "html_url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "stargazers_count": 81570,
+      "forks_count": 7587,
+      "topics": [
+        "agent-skills",
+        "artificial-intelligence",
+        "automation",
+        "bot",
+        "command-line",
+        "data-science"
+      ],
+      "updated_at": "2026-12-07T06:01:32Z",
+      "created_at": "2026-01-23T20:37:37Z"
+    },
+    {
+      "id": 1010681419,
+      "name": "learn-claude-code",
+      "full_name": "shareAI-lab/learn-claude-code",
+      "html_url": "https://github.com/shareAI-lab/learn-claude-code",
+      "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
+      "language": "Python",
+      "stargazers_count": 81379,
+      "forks_count": 12956,
+      "topics": [
+        "agent",
+        "agent-development",
+        "ai-agent",
+        "claude",
+        "claude-code",
+        "educational"
+      ],
+      "updated_at": "2026-12-07T05:42:13Z",
+      "created_at": "2025-06-29T15:34:15Z"
     },
     {
       "id": 579082810,
@@ -1308,8 +1324,8 @@
       "html_url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
       "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
       "language": "MDX",
-      "stargazers_count": 80454,
-      "forks_count": 8798,
+      "stargazers_count": 80614,
+      "forks_count": 8823,
       "topics": [
         "agent",
         "agents",
@@ -1318,7 +1334,7 @@
         "deep-learning",
         "generative-ai"
       ],
-      "updated_at": "2026-11-30T05:38:36Z",
+      "updated_at": "2026-12-07T06:00:22Z",
       "created_at": "2022-12-16T16:04:50Z"
     },
     {
@@ -1328,8 +1344,8 @@
       "html_url": "https://github.com/usestrix/strix",
       "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
       "language": "Python",
-      "stargazers_count": 78309,
-      "forks_count": 9001,
+      "stargazers_count": 79406,
+      "forks_count": 9257,
       "topics": [
         "agents",
         "ai-hacking",
@@ -1338,7 +1354,7 @@
         "ai-security",
         "artificial-intelligence"
       ],
-      "updated_at": "2026-11-30T05:49:17Z",
+      "updated_at": "2026-12-07T05:57:12Z",
       "created_at": "2025-08-05T21:28:30Z"
     },
     {
@@ -1348,8 +1364,8 @@
       "html_url": "https://github.com/tesseract-ocr/tesseract",
       "description": "Tesseract Open Source OCR Engine (main repository)",
       "language": "C++",
-      "stargazers_count": 77719,
-      "forks_count": 10932,
+      "stargazers_count": 77806,
+      "forks_count": 10938,
       "topics": [
         "hacktoberfest",
         "lstm",
@@ -1358,28 +1374,48 @@
         "ocr-engine",
         "tesseract"
       ],
-      "updated_at": "2026-11-30T04:58:24Z",
+      "updated_at": "2026-12-07T05:37:57Z",
       "created_at": "2014-08-12T18:04:59Z"
     },
     {
-      "id": 1140843380,
-      "name": "last30days-skill",
-      "full_name": "mvanhorn/last30days-skill",
-      "html_url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "id": 1136666433,
+      "name": "humanizer",
+      "full_name": "blader/humanizer",
+      "html_url": "https://github.com/blader/humanizer",
+      "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "Python",
-      "stargazers_count": 77670,
-      "forks_count": 6970,
+      "stargazers_count": 77780,
+      "forks_count": 6145,
       "topics": [
         "agent-skills",
-        "artificial-intelligence",
-        "automation",
-        "bot",
-        "command-line",
-        "data-science"
+        "ai-humanizer",
+        "ai-writing",
+        "chatgpt",
+        "claude",
+        "claude-code"
       ],
-      "updated_at": "2026-11-30T06:03:33Z",
-      "created_at": "2026-01-23T20:37:37Z"
+      "updated_at": "2026-12-07T05:36:46Z",
+      "created_at": "2026-01-18T05:30:15Z"
+    },
+    {
+      "id": 1131513930,
+      "name": "daily_stock_analysis",
+      "full_name": "ZhuLinsen/daily_stock_analysis",
+      "html_url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "language": "Python",
+      "stargazers_count": 76483,
+      "forks_count": 59654,
+      "topics": [
+        "a-stock",
+        "ai-agent",
+        "aigc",
+        "llm",
+        "quant",
+        "quantitative-finance"
+      ],
+      "updated_at": "2026-12-07T06:04:41Z",
+      "created_at": "2026-01-10T06:43:20Z"
     },
     {
       "id": 646410686,
@@ -1388,8 +1424,8 @@
       "html_url": "https://github.com/hiyouga/LlamaFactory",
       "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
       "language": "Python",
-      "stargazers_count": 76321,
-      "forks_count": 9424,
+      "stargazers_count": 76423,
+      "forks_count": 9428,
       "topics": [
         "agent",
         "ai",
@@ -1398,7 +1434,7 @@
         "gemma",
         "gpt"
       ],
-      "updated_at": "2026-11-30T03:34:55Z",
+      "updated_at": "2026-12-07T06:00:08Z",
       "created_at": "2023-05-28T10:09:12Z"
     },
     {
@@ -1408,8 +1444,8 @@
       "html_url": "https://github.com/binhnguyennus/awesome-scalability",
       "description": "The Patterns of Scalable, Reliable, and Performant Large-Scale Systems",
       "language": null,
-      "stargazers_count": 76125,
-      "forks_count": 7249,
+      "stargazers_count": 76277,
+      "forks_count": 7252,
       "topics": [
         "architecture",
         "awesome",
@@ -1418,7 +1454,7 @@
         "big-data",
         "computer-science"
       ],
-      "updated_at": "2026-11-30T05:59:34Z",
+      "updated_at": "2026-12-07T04:59:03Z",
       "created_at": "2017-12-27T03:46:40Z"
     },
     {
@@ -1428,8 +1464,8 @@
       "html_url": "https://github.com/openbq-org/OpenBB",
       "description": "Open Data Platform for analysts, quants and AI agents.",
       "language": "Python",
-      "stargazers_count": 75894,
-      "forks_count": 7924,
+      "stargazers_count": 76121,
+      "forks_count": 7969,
       "topics": [
         "ai",
         "crypto",
@@ -1438,68 +1474,8 @@
         "equity",
         "finance"
       ],
-      "updated_at": "2026-11-30T05:48:13Z",
+      "updated_at": "2026-12-07T06:04:28Z",
       "created_at": "2020-12-20T10:46:38Z"
-    },
-    {
-      "id": 1131513930,
-      "name": "daily_stock_analysis",
-      "full_name": "ZhuLinsen/daily_stock_analysis",
-      "html_url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "language": "Python",
-      "stargazers_count": 75395,
-      "forks_count": 59092,
-      "topics": [
-        "a-stock",
-        "ai-agent",
-        "aigc",
-        "llm",
-        "quant",
-        "quantitative-finance"
-      ],
-      "updated_at": "2026-11-30T05:51:01Z",
-      "created_at": "2026-01-10T06:43:20Z"
-    },
-    {
-      "id": 1136666433,
-      "name": "humanizer",
-      "full_name": "blader/humanizer",
-      "html_url": "https://github.com/blader/humanizer",
-      "description": "Agent skill that removes signs of AI-generated writing from text",
-      "language": "Python",
-      "stargazers_count": 75090,
-      "forks_count": 5907,
-      "topics": [
-        "agent-skills",
-        "ai-humanizer",
-        "ai-writing",
-        "chatgpt",
-        "claude",
-        "claude-code"
-      ],
-      "updated_at": "2026-11-30T06:00:35Z",
-      "created_at": "2026-01-18T05:30:15Z"
-    },
-    {
-      "id": 976921297,
-      "name": "system_prompts_leaks",
-      "full_name": "asgeirtj/system_prompts_leaks",
-      "html_url": "https://github.com/asgeirtj/system_prompts_leaks",
-      "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
-      "language": "Python",
-      "stargazers_count": 73719,
-      "forks_count": 12081,
-      "topics": [
-        "ai",
-        "ai-agents",
-        "ai-prompts",
-        "anthropic",
-        "chatbot",
-        "chatgpt"
-      ],
-      "updated_at": "2026-11-30T05:58:21Z",
-      "created_at": "2025-05-03T02:43:56Z"
     },
     {
       "id": 834369920,
@@ -1508,33 +1484,34 @@
       "html_url": "https://github.com/jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
-      "stargazers_count": 73154,
-      "forks_count": 9661,
+      "stargazers_count": 75832,
+      "forks_count": 10078,
       "topics": [
         "artificial-intelligence",
         "large-language-model"
       ],
-      "updated_at": "2026-11-30T06:04:18Z",
+      "updated_at": "2026-12-07T06:04:47Z",
       "created_at": "2024-07-27T04:34:12Z"
     },
     {
-      "id": 660551251,
-      "name": "MetaGPT",
-      "full_name": "FoundationAgents/MetaGPT",
-      "html_url": "https://github.com/FoundationAgents/MetaGPT",
-      "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
+      "id": 976921297,
+      "name": "system_prompts_leaks",
+      "full_name": "asgeirtj/system_prompts_leaks",
+      "html_url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
       "language": "Python",
-      "stargazers_count": 71529,
-      "forks_count": 9134,
+      "stargazers_count": 74217,
+      "forks_count": 12210,
       "topics": [
-        "agent",
-        "gpt",
-        "llm",
-        "metagpt",
-        "multi-agent"
+        "ai",
+        "ai-agents",
+        "ai-prompts",
+        "anthropic",
+        "chatbot",
+        "chatgpt"
       ],
-      "updated_at": "2026-11-30T06:04:52Z",
-      "created_at": "2023-06-30T09:04:55Z"
+      "updated_at": "2026-12-07T06:04:10Z",
+      "created_at": "2025-05-03T02:43:56Z"
     },
     {
       "id": 344190478,
@@ -1543,8 +1520,8 @@
       "html_url": "https://github.com/microsoft/AI-For-Beginners",
       "description": "12 Weeks, 24 Lessons, AI for All!",
       "language": "Jupyter Notebook",
-      "stargazers_count": 71399,
-      "forks_count": 13914,
+      "stargazers_count": 71637,
+      "forks_count": 14008,
       "topics": [
         "ai",
         "artificial-intelligence",
@@ -1553,8 +1530,27 @@
         "deep-learning",
         "gan"
       ],
-      "updated_at": "2026-11-30T05:34:58Z",
+      "updated_at": "2026-12-07T05:46:49Z",
       "created_at": "2021-03-03T16:27:36Z"
+    },
+    {
+      "id": 660551251,
+      "name": "MetaGPT",
+      "full_name": "FoundationAgents/MetaGPT",
+      "html_url": "https://github.com/FoundationAgents/MetaGPT",
+      "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
+      "language": "Python",
+      "stargazers_count": 71579,
+      "forks_count": 9148,
+      "topics": [
+        "agent",
+        "gpt",
+        "llm",
+        "metagpt",
+        "multi-agent"
+      ],
+      "updated_at": "2026-12-07T04:05:44Z",
+      "created_at": "2023-06-30T09:04:55Z"
     },
     {
       "id": 656099147,
@@ -1563,8 +1559,8 @@
       "html_url": "https://github.com/mem0ai/mem0",
       "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
       "language": "Python",
-      "stargazers_count": 69649,
-      "forks_count": 8294,
+      "stargazers_count": 70145,
+      "forks_count": 8370,
       "topics": [
         "agentic-memory",
         "agentic-memory-system",
@@ -1573,7 +1569,7 @@
         "ai-agents",
         "chatgpt"
       ],
-      "updated_at": "2026-11-30T05:49:25Z",
+      "updated_at": "2026-12-07T05:10:09Z",
       "created_at": "2023-06-20T08:58:36Z"
     },
     {
@@ -1583,8 +1579,8 @@
       "html_url": "https://github.com/Mintplex-Labs/anything-llm",
       "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
       "language": "JavaScript",
-      "stargazers_count": 68784,
-      "forks_count": 7779,
+      "stargazers_count": 68975,
+      "forks_count": 7827,
       "topics": [
         "agent-computer",
         "agent-harness",
@@ -1593,7 +1589,7 @@
         "agentic-workflow",
         "ai-agents"
       ],
-      "updated_at": "2026-11-30T05:46:14Z",
+      "updated_at": "2026-12-07T05:30:14Z",
       "created_at": "2023-06-04T02:29:14Z"
     },
     {
@@ -1603,8 +1599,8 @@
       "html_url": "https://github.com/scikit-learn/scikit-learn",
       "description": "scikit-learn: machine learning in Python",
       "language": "Python",
-      "stargazers_count": 68385,
-      "forks_count": 27723,
+      "stargazers_count": 68513,
+      "forks_count": 27769,
       "topics": [
         "data-analysis",
         "data-science",
@@ -1612,7 +1608,7 @@
         "python",
         "statistics"
       ],
-      "updated_at": "2026-11-30T04:04:53Z",
+      "updated_at": "2026-12-07T04:12:11Z",
       "created_at": "2010-08-17T09:43:38Z"
     },
     {
@@ -1622,8 +1618,8 @@
       "html_url": "https://github.com/labmlai/annotated_deep_learning_paper_implementations",
       "description": "🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformers (original, xl, switch, feedback, vit, ...), optimizers (adam, adabelief, sophia, ...), gans(cyclegan, stylegan2, ...), 🎮 reinforcement learning (ppo, dqn), capsnet, distillation, ... 🧠",
       "language": "Python",
-      "stargazers_count": 67811,
-      "forks_count": 6778,
+      "stargazers_count": 67835,
+      "forks_count": 6770,
       "topics": [
         "attention",
         "deep-learning",
@@ -1632,7 +1628,7 @@
         "literate-programming",
         "lora"
       ],
-      "updated_at": "2026-11-30T02:29:57Z",
+      "updated_at": "2026-12-07T04:59:07Z",
       "created_at": "2020-08-25T02:29:34Z"
     },
     {
@@ -1642,36 +1638,16 @@
       "html_url": "https://github.com/upstash/context7",
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "language": "TypeScript",
-      "stargazers_count": 65668,
-      "forks_count": 3285,
+      "stargazers_count": 66009,
+      "forks_count": 3321,
       "topics": [
         "llm",
         "mcp",
         "mcp-server",
         "vibe-coding"
       ],
-      "updated_at": "2026-11-30T05:57:08Z",
+      "updated_at": "2026-12-07T05:56:57Z",
       "created_at": "2025-03-26T23:40:39Z"
-    },
-    {
-      "id": 33015583,
-      "name": "keras",
-      "full_name": "keras-team/keras",
-      "html_url": "https://github.com/keras-team/keras",
-      "description": "Deep Learning for humans",
-      "language": "Python",
-      "stargazers_count": 64460,
-      "forks_count": 19812,
-      "topics": [
-        "data-science",
-        "deep-learning",
-        "jax",
-        "machine-learning",
-        "neural-networks",
-        "python"
-      ],
-      "updated_at": "2026-11-30T04:19:52Z",
-      "created_at": "2015-03-28T00:35:42Z"
     },
     {
       "id": 671269505,
@@ -1680,8 +1656,8 @@
       "html_url": "https://github.com/BerriAI/litellm",
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "language": "Python",
-      "stargazers_count": 64150,
-      "forks_count": 13677,
+      "stargazers_count": 64637,
+      "forks_count": 13866,
       "topics": [
         "ai-gateway",
         "anthropic",
@@ -1690,8 +1666,28 @@
         "gateway",
         "langchain"
       ],
-      "updated_at": "2026-11-30T05:51:30Z",
+      "updated_at": "2026-12-07T06:05:00Z",
       "created_at": "2023-07-27T00:09:52Z"
+    },
+    {
+      "id": 33015583,
+      "name": "keras",
+      "full_name": "keras-team/keras",
+      "html_url": "https://github.com/keras-team/keras",
+      "description": "Deep Learning for humans",
+      "language": "Python",
+      "stargazers_count": 64462,
+      "forks_count": 19818,
+      "topics": [
+        "data-science",
+        "deep-learning",
+        "jax",
+        "machine-learning",
+        "neural-networks",
+        "python"
+      ],
+      "updated_at": "2026-12-07T05:58:14Z",
+      "created_at": "2015-03-28T00:35:42Z"
     },
     {
       "id": 974186260,
@@ -1700,8 +1696,8 @@
       "html_url": "https://github.com/sansan0/TrendRadar",
       "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
       "language": "TypeScript",
-      "stargazers_count": 63968,
-      "forks_count": 24941,
+      "stargazers_count": 64139,
+      "forks_count": 24974,
       "topics": [
         "ai",
         "bark",
@@ -1710,7 +1706,7 @@
         "docker",
         "email"
       ],
-      "updated_at": "2026-11-30T06:04:09Z",
+      "updated_at": "2026-12-07T05:35:17Z",
       "created_at": "2025-04-28T11:42:16Z"
     },
     {
@@ -1720,8 +1716,8 @@
       "html_url": "https://github.com/ultralytics/ultralytics",
       "description": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking",
       "language": "Python",
-      "stargazers_count": 63858,
-      "forks_count": 12063,
+      "stargazers_count": 64046,
+      "forks_count": 12081,
       "topics": [
         "computer-vision",
         "deep-learning",
@@ -1730,28 +1726,8 @@
         "machine-learning",
         "object-detection"
       ],
-      "updated_at": "2026-11-30T05:50:00Z",
+      "updated_at": "2026-12-07T06:02:05Z",
       "created_at": "2022-09-11T16:39:45Z"
-    },
-    {
-      "id": 1201656210,
-      "name": "mempalace",
-      "full_name": "MemPalace/mempalace",
-      "html_url": "https://github.com/MemPalace/mempalace",
-      "description": "The best-benchmarked open-source AI memory system. And it's free.",
-      "language": "Python",
-      "stargazers_count": 60762,
-      "forks_count": 7675,
-      "topics": [
-        "ai",
-        "chromadb",
-        "llm",
-        "mcp",
-        "memory",
-        "python"
-      ],
-      "updated_at": "2026-11-30T05:16:18Z",
-      "created_at": "2026-04-05T01:12:07Z"
     },
     {
       "id": 1053118194,
@@ -1760,8 +1736,8 @@
       "html_url": "https://github.com/bojieli/ai-agent-book",
       "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
       "language": "Python",
-      "stargazers_count": 60304,
-      "forks_count": 7084,
+      "stargazers_count": 60947,
+      "forks_count": 7189,
       "topics": [
         "agent",
         "agent-memory",
@@ -1770,8 +1746,28 @@
         "coding-agent",
         "context-engineering"
       ],
-      "updated_at": "2026-11-30T05:55:12Z",
+      "updated_at": "2026-12-07T05:54:57Z",
       "created_at": "2025-09-09T02:41:44Z"
+    },
+    {
+      "id": 1201656210,
+      "name": "mempalace",
+      "full_name": "MemPalace/mempalace",
+      "html_url": "https://github.com/MemPalace/mempalace",
+      "description": "The best-benchmarked open-source AI memory system. And it's free.",
+      "language": "Python",
+      "stargazers_count": 60856,
+      "forks_count": 7687,
+      "topics": [
+        "ai",
+        "chromadb",
+        "llm",
+        "mcp",
+        "memory",
+        "python"
+      ],
+      "updated_at": "2026-12-07T05:42:15Z",
+      "created_at": "2026-04-05T01:12:07Z"
     },
     {
       "id": 969302809,
@@ -1780,8 +1776,8 @@
       "html_url": "https://github.com/hesreallyhim/awesome-claude-code",
       "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
       "language": "Python",
-      "stargazers_count": 59070,
-      "forks_count": 5035,
+      "stargazers_count": 59535,
+      "forks_count": 5056,
       "topics": [
         "agent-skills",
         "agentic-code",
@@ -1790,7 +1786,7 @@
         "ai-workflows",
         "anthropic"
       ],
-      "updated_at": "2026-11-30T05:48:12Z",
+      "updated_at": "2026-12-07T06:01:16Z",
       "created_at": "2025-04-19T20:55:59Z"
     },
     {
@@ -1800,8 +1796,8 @@
       "html_url": "https://github.com/pathwaycom/serviette",
       "description": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.",
       "language": "Python",
-      "stargazers_count": 58664,
-      "forks_count": 1537,
+      "stargazers_count": 58622,
+      "forks_count": 1534,
       "topics": [
         "chromadb",
         "document-qa",
@@ -1810,7 +1806,7 @@
         "live-data",
         "llm"
       ],
-      "updated_at": "2026-11-30T05:53:01Z",
+      "updated_at": "2026-12-07T05:45:35Z",
       "created_at": "2023-07-19T08:43:37Z"
     },
     {
@@ -1820,8 +1816,8 @@
       "html_url": "https://github.com/deepfakes/faceswap",
       "description": "Deepfakes Software For All",
       "language": "Python",
-      "stargazers_count": 57642,
-      "forks_count": 13404,
+      "stargazers_count": 57652,
+      "forks_count": 13407,
       "topics": [
         "deep-face-swap",
         "deep-learning",
@@ -1830,7 +1826,7 @@
         "deepfakes",
         "deeplearning"
       ],
-      "updated_at": "2026-11-29T16:18:35Z",
+      "updated_at": "2026-12-06T22:14:59Z",
       "created_at": "2017-12-19T09:44:13Z"
     },
     {
@@ -1840,15 +1836,15 @@
       "html_url": "https://github.com/ageitgey/face_recognition",
       "description": "The world's simplest facial recognition api for Python and the command line",
       "language": "Python",
-      "stargazers_count": 56920,
-      "forks_count": 13644,
+      "stargazers_count": 56929,
+      "forks_count": 13638,
       "topics": [
         "face-detection",
         "face-recognition",
         "machine-learning",
         "python"
       ],
-      "updated_at": "2026-11-29T12:40:13Z",
+      "updated_at": "2026-12-07T03:20:57Z",
       "created_at": "2017-03-03T21:52:39Z"
     },
     {
@@ -1858,8 +1854,8 @@
       "html_url": "https://github.com/FlowiseAI/Flowise",
       "description": "Build AI Agents, Visually",
       "language": "TypeScript",
-      "stargazers_count": 55605,
-      "forks_count": 25100,
+      "stargazers_count": 55606,
+      "forks_count": 25082,
       "topics": [
         "agentic-ai",
         "agentic-workflow",
@@ -1868,7 +1864,7 @@
         "chatbot",
         "chatgpt"
       ],
-      "updated_at": "2026-11-30T05:13:55Z",
+      "updated_at": "2026-12-07T04:49:13Z",
       "created_at": "2023-03-31T12:23:09Z"
     },
     {
@@ -1878,8 +1874,8 @@
       "html_url": "https://github.com/CherryHQ/cherry-studio",
       "description": "Your AI workspace for models, agents, and productivity.",
       "language": "TypeScript",
-      "stargazers_count": 53980,
-      "forks_count": 5295,
+      "stargazers_count": 54193,
+      "forks_count": 5333,
       "topics": [
         "agent-skills",
         "agent-workspace",
@@ -1888,7 +1884,7 @@
         "ai-models",
         "ai-productivity"
       ],
-      "updated_at": "2026-11-30T05:54:12Z",
+      "updated_at": "2026-12-07T05:40:30Z",
       "created_at": "2024-05-24T01:56:26Z"
     },
     {
@@ -1898,8 +1894,8 @@
       "html_url": "https://github.com/run-llama/llama_index",
       "description": "LlamaIndex is the document processing platform for AI",
       "language": "Python",
-      "stargazers_count": 53078,
-      "forks_count": 8678,
+      "stargazers_count": 53177,
+      "forks_count": 8745,
       "topics": [
         "agents",
         "application",
@@ -1908,7 +1904,7 @@
         "framework",
         "llamaindex"
       ],
-      "updated_at": "2026-11-30T06:01:34Z",
+      "updated_at": "2026-12-07T05:35:30Z",
       "created_at": "2022-11-02T04:24:54Z"
     },
     {
@@ -1918,8 +1914,8 @@
       "html_url": "https://github.com/Avik-Jain/100-Days-Of-ML-Code",
       "description": "100 Days of ML Coding",
       "language": null,
-      "stargazers_count": 52082,
-      "forks_count": 11609,
+      "stargazers_count": 52089,
+      "forks_count": 11598,
       "topics": [
         "100-days-of-code-log",
         "100daysofcode",
@@ -1928,7 +1924,7 @@
         "infographics",
         "linear-algebra"
       ],
-      "updated_at": "2026-11-29T20:07:10Z",
+      "updated_at": "2026-12-07T05:54:11Z",
       "created_at": "2018-07-05T09:11:43Z"
     },
     {
@@ -1938,8 +1934,8 @@
       "html_url": "https://github.com/roboflow/supervision",
       "description": "We write your reusable computer vision tools. 💜",
       "language": "Python",
-      "stargazers_count": 51751,
-      "forks_count": 4968,
+      "stargazers_count": 51960,
+      "forks_count": 5029,
       "topics": [
         "classification",
         "coco",
@@ -1948,7 +1944,7 @@
         "hacktoberfest",
         "image-processing"
       ],
-      "updated_at": "2026-11-30T03:23:58Z",
+      "updated_at": "2026-12-07T05:51:03Z",
       "created_at": "2022-11-28T14:08:44Z"
     }
   ]

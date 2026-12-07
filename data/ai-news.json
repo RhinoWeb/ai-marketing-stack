@@ -1,13 +1,33 @@
 {
-  "updated_at": "2026-11-30T06:05:08.777Z",
+  "updated_at": "2026-12-07T06:05:03.216Z",
   "articles": [
+    {
+      "objectID": "50783703",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "author": "supermatt",
+      "points": 876,
+      "num_comments": 297,
+      "created_at_i": 1796564171,
+      "story_text": null
+    },
+    {
+      "objectID": "50757517",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "author": "theanonymousone",
+      "points": 720,
+      "num_comments": 486,
+      "created_at_i": 1796369084,
+      "story_text": null
+    },
     {
       "objectID": "50627340",
       "title": "LLM agents work for their parent companies, not for you",
       "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
       "author": "surprisetalk",
-      "points": 1034,
-      "num_comments": 416,
+      "points": 1038,
+      "num_comments": 417,
       "created_at_i": 1795524015,
       "story_text": null
     },
@@ -27,7 +47,7 @@
       "url": "https://news.umich.edu/generative-ai-uses-more-energy-on-non-english-text/",
       "author": "DeepLogin",
       "points": 231,
-      "num_comments": 131,
+      "num_comments": 130,
       "created_at_i": 1794323248,
       "story_text": null
     },
@@ -187,7 +207,7 @@
       "url": "https://human-in-the-loop.bearblog.dev/llms-are-eroding-my-software-engineering-career-and-i-dont-know-what-to-do/",
       "author": "poisonfountain",
       "points": 1151,
-      "num_comments": 1074,
+      "num_comments": 1071,
       "created_at_i": 1780836569,
       "story_text": "<a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20260607163135&#x2F;https:&#x2F;&#x2F;human-in-the-loop.bearblog.dev&#x2F;llms-are-eroding-my-software-engineering-career-and-i-dont-know-what-to-do&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20260607163135&#x2F;https:&#x2F;&#x2F;human-in-...</a><p><a href=\"https:&#x2F;&#x2F;archive.is&#x2F;i55Th\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.is&#x2F;i55Th</a>"
     },
@@ -330,16 +350,6 @@
       "num_comments": 43,
       "created_at_i": 1771176179,
       "story_text": "Hi everyone,<p>I run a generative AI infra company, unified API for 600+ models. Our team started deploying AI agents for our marketing and lead gen ops: content, engagement, analytics across multiple X accounts.<p>OpenClaw worked fine for single agents. But at ~14 agents across 6 accounts, the problem shifted from &quot;how do I build agents&quot; to &quot;how do I manage them.&quot;<p>Deployment, monitoring, team isolation, figuring out which agent broke what at 3am. Classic orchestration problem.<p>So I built klaw, modeled on Kubernetes:\nClusters — isolated environments per org&#x2F;project\nNamespaces — team-level isolation (marketing, sales, support)\nChannels — connect agents to Slack, X, Discord\nSkills — reusable agent capabilities via a marketplace<p>CLI works like kubectl:\nklaw create cluster mycompany\nklaw create namespace marketing\nklaw deploy agent.yaml<p>I also rewrote from Node.js to Go — agents went from 800MB+ to under 10MB each.<p>Quick usage example: I run a &quot;content cluster&quot; where each X account is its own namespace. Agent misbehaving on one account can&#x27;t affect others. Adding a new account is klaw create namespace [account] + deploy the same config. 30 seconds.<p>The key differentiator vs frameworks like CrewAI or LangGraph: those define how agents collaborate on tasks. klaw operates one layer above — managing fleets of agents across teams with isolation and operational tooling. You could run CrewAI agents inside klaw namespaces.<p>Happy to answer questions."
-    },
-    {
-      "objectID": "46988596",
-      "title": "Improving 15 LLMs at Coding in One Afternoon. Only the Harness Changed",
-      "url": "http://blog.can.ac/2026/02/12/the-harness-problem/",
-      "author": "kachapopopow",
-      "points": 832,
-      "num_comments": 295,
-      "created_at_i": 1770903020,
-      "story_text": null
     },
     {
       "objectID": "46840924",
@@ -983,16 +993,6 @@
       "num_comments": 44,
       "created_at_i": 1706732685,
       "story_text": "It&#x27;s no surprise, really, but I&#x27;m starting to see companies sticking AI into places where it just doesn&#x27;t make any sense.  I&#x27;m not talking about the use of AI all over marketing materials. That&#x27;s a given.<p>I&#x27;m talking about things like my CEO wanting me to build an AI sales assistant when a simple web form would actually be faster to develop and use.<p>What are you seeing?"
-    },
-    {
-      "objectID": "38814093",
-      "title": "Things are about to get worse for generative AI",
-      "url": "https://garymarcus.substack.com/p/things-are-about-to-get-a-lot-worse",
-      "author": "eddyzh",
-      "points": 403,
-      "num_comments": 755,
-      "created_at_i": 1703931430,
-      "story_text": null
     }
   ]
 }
